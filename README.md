@@ -217,4 +217,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-*Built with ❤️ by [QuensultingAI](https://github.com/Alok-28)*
+*Built with ❤️ by (https://github.com/Alok-28)*
