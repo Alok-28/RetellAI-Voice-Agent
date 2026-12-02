@@ -1,6 +1,6 @@
-# 🦷 QuensultingAI Dental Receptionist Agent
+# 🦷 Receptionist Agent
 
-> An AI-powered voice receptionist for QuensultingAI Dental Clinic — built with **Retell AI**, **n8n**, **Google Calendar**, and **Google Sheets** to automate appointment booking end-to-end.
+> An AI-powered voice receptionist for Dental Clinic — built with **Retell AI**, **n8n**, **Google Calendar**, and **Google Sheets** to automate appointment booking end-to-end.
 
 ---
 
